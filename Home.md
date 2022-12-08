@@ -2,6 +2,16 @@
 
 Make sure you read README.md first. I won't be repeating stuff from there unless absolutely necessary.
 
+## FAQ
+
+### Syntax highlighting / LSP doesn't work on session load
+
+Make sure to enable "localoptions" in session options.
+
+```lua
+vim.opt.sessionoptions:append("localoptions")
+```
+
 ### Writing a status line component for projections
 
 `Session.info()` is the function you are looking for.
